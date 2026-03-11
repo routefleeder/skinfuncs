@@ -1,0 +1,9 @@
+EXPORTS
+	Supports
+	Load
+	Unload
+	AmxLoad
+	AmxUnload
+	ProcessTick
+	OnGameModeInit
+	OnGameModeExit

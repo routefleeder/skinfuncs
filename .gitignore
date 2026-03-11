@@ -1,0 +1,5 @@
+.vscode/
+build/
+client/build/
+client/plugin-sdk-cmake_backup/
+SkinFuncs.code-workspace
